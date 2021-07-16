@@ -1,14 +1,15 @@
 # Features:
 ## 1. Photos
-- Users can create, read, update, and delete photos
+- Users can upload, list, update, and delete photos
 - All users can browse through photos
 
 ## 2. Albums
-- Users can create, read, update, and delete albums
+- Users can create, list, update, and delete albums
 - All users can browse through albums
+- Logged-in users can add images to their albums
 
 ## 3. Comments
-- Logged in users can post/delete comments for photos
+- Logged-in users can post, edit, and delete comments for photos
 - All users can see the comments 
 
 ## 4. Bonus: Tags/Search
