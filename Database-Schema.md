@@ -20,7 +20,7 @@
 | createdAt | date | not null |
 | updatedAt | date | not null |
 
-* belongTo Users
+* belongsTo Users
 * hasMany Images
 
 # Images
@@ -35,7 +35,7 @@
 | createdAt | date | not null |
 | updatedAt | date | not null |
 
-* belongToMany Albums
+* belongsToMany Albums
 * belongsTo Users
 * hasMany Comments
 
