@@ -15,7 +15,7 @@
 | column name | datatype | details |
 | ---- | ------ | ------------ |
 | id | integer | not null, PK |
-| title | string(255) | not null |
+| title | string(50) | not null |
 | userId | integer | not null, FK(Users) |
 | createdAt | date | not null |
 | updatedAt | date | not null |
