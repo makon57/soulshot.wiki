@@ -38,7 +38,7 @@
 * belongsTo Users
 * hasMany Comments
 
-# Joins 
+# AlbumImages (joins table)
 | column name | datatype | details |
 | ---- | ------ | ------------ |
 | id | integer | not null, PK |
@@ -63,4 +63,4 @@
 * belongsTo Users
 * belongsTo Images
 
-![SoulShot Database Schema](https://i.imgur.com/iGH8O4j.png)
+![SoulShot Database Schema](https://i.imgur.com/TtwewSF.png)
