@@ -63,4 +63,4 @@
 * belongsTo Users
 * belongsTo Images
 
-![SoulShot Database Schema](https://i.imgur.com/GxIZI4P.png)
+![SoulShot Database Schema](https://i.imgur.com/iGH8O4j.png)
