@@ -56,11 +56,11 @@
 | id | integer | not null, PK |
 | userId | integer| not null, FK(Users)|
 | imageId | integer | not null, FK(Images)|
-| text | text | not null |
+| comment | text | not null |
 | createdAt | date | not null |
 | updatedAt | date | not null |
 
 * belongsTo Users
 * belongsTo Images
 
-![SoulShot Database Schema](https://i.imgur.com/TtwewSF.png)
+![SoulShot Database Schema](https://i.imgur.com/8tWq0Ap.png)
