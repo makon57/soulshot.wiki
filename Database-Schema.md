@@ -27,11 +27,11 @@
 | column name | datatype | details |
 | ---- | ------ | ------------ |
 | id | integer | not null, PK |
-| name | string(50) | not null, unique|
+| name | string(50) | unique |
 | userId | integer | not null, FK(Users) |
-| albumId | integer | not null, FK(Albums) |
+| albumId | integer | FK(Albums) |
 | imageUrl | string(255) | not null |
-| description | text | not null |
+| description | text |  |
 | createdAt | date | not null |
 | updatedAt | date | not null |
 
