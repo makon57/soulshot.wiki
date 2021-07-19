@@ -21,7 +21,7 @@
 | updatedAt | date | not null |
 
 * belongsTo Users
-* hasMany Images through Joins
+* belongsToMany Images through Joins
 
 # Images
 | column name | datatype | details |
