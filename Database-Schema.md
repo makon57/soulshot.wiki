@@ -15,29 +15,40 @@
 | column name | datatype | details |
 | ---- | ------ | ------------ |
 | id | integer | not null, PK |
+| title | string(255) | not null |
 | userId | integer | not null, FK(Users) |
-| name | string(255) | not null |
 | createdAt | date | not null |
 | updatedAt | date | not null |
 
 * belongsTo Users
-* hasMany Images
+* hasMany Images through Joins
 
 # Images
 | column name | datatype | details |
 | ---- | ------ | ------------ |
 | id | integer | not null, PK |
-| name | string(50) | unique |
+| title | string(50) | unique |
 | userId | integer | not null, FK(Users) |
-| albumId | integer | FK(Albums) |
 | imageUrl | string(255) | not null |
-| description | text |  |
+| description | text | not null |
 | createdAt | date | not null |
 | updatedAt | date | not null |
 
-* belongsToMany Albums
+* belongsToMany Albums through Joins
 * belongsTo Users
 * hasMany Comments
+
+# Joins 
+| column name | datatype | details |
+| ---- | ------ | ------------ |
+| id | integer | not null, PK |
+| imageId | integer| not null, FK(Images)|
+| albumId | integer | not null, FK(Albums) |
+| createdAt | date | not null |
+| updatedAt | date | not null |
+
+* belongsTo Albums 
+* hasMany Images
 
 # Comments
 | column name | datatype | details |
