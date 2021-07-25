@@ -5,3 +5,5 @@
 List of features needed for the minimum viable product.
 # [Database Schema](https://github.com/makon57/soulshot/wiki/Database-Schema)
 Schema of the PostgresQL database.
+# [React Components List](https://github.com/makon57/soulshot/wiki/React-Components-List)
+List of React components used.
